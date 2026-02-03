@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import 'Core/Theme/app_theme.dart';
 import 'Features/ImageGeneration/Presentation/Screens/image_generation_screen.dart';
 
 void main() async {
@@ -19,9 +21,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'AI Image Generator',
+      title: 'Yapay Zekâ Görsel Üretici',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData.dark(useMaterial3: true), // ثيم داكن وعصري
+      theme: AppTheme.dark,
       home: const ImageGenerationScreen(),
     );
   }
